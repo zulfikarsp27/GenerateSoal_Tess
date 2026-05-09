@@ -1,0 +1,6 @@
+{
+  "name": "Guru SATSET: Generate Soal Sumatif",
+  "description": "Tool bantu guru SMA Laboratorium UPGRIS untuk menghasilkan soal sumatif (UAS) berbasis HOTS secara instan menggunakan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
